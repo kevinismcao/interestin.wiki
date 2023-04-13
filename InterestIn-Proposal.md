@@ -4,9 +4,10 @@ Welcome to the InterestIn wiki!
 
 [InterestIn]
 
-+[MVP list](mvp-list)
-+[Schema](schema)
-+[Routes](routes)
-+[Sample State](sample-state)
-+[Component Hierarchy](component-hierarchy)
-+[Wireframes](wireframes)
++ [MVP list](mvp-list)
++ [Database Schema](database-schema)
++ [Sample State](sample-state)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)

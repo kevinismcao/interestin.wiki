@@ -1,4 +1,3 @@
-
 InterestIn, a Pinterest clone, is a social media platform that allows you to share, save and pin images uploaded by other users or yourself. These "pins" can be organized on boards and show up on your profile page.
 
 ## 1. Hosting 

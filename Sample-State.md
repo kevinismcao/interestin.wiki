@@ -7,8 +7,6 @@
            username: "demo_user",
            pinsId: [1],
            boardsId: [1],
-           followers: [2, 3],
-           following: [2],
            boardsFollowing: [2, 3]
        },
        2: {
@@ -16,8 +14,6 @@
            username: "kevin123",        
            pinsId: [2,3], 
            boardsId: [2,3],
-           followers: [1, 3],
-           following: [1],
            boardsFollowing: [2, 3]
        },
        3: {
@@ -25,8 +21,6 @@
            username: "jj329",          
            pinsId: [], 
            boardsId: [],
-           followers: [],
-           following: [1, 2],
            boardsFollowing: [1]
        }
     },
@@ -36,7 +30,7 @@
            title: "Snowboarding",
            description: "", 
            uploaderId: 1,
-           boardId: 1,
+           boardId: [1]
            url: ""
        },
        2: {

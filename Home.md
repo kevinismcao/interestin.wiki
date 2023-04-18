@@ -9,5 +9,3 @@ Welcome to the InterestIn wiki!
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
 + [Backend Routes](backend-routes)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)

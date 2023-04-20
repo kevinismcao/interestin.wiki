@@ -5,23 +5,17 @@
        1: {
            id: 1,
            username: "demo_user",
-           pinsId: [1],
-           boardsId: [1],
-           boardsFollowing: [2, 3]
+           email: "demouser@gmail.com"
        },
        2: {
            id: 2,
-           username: "kevin123",        
-           pinsId: [2,3], 
-           boardsId: [2,3],
-           boardsFollowing: [2, 3]
+           username: "kevin123",  
+           email: "kevin@gmail.com"
        },
        3: {
            id: 3,
            username: "jj329",          
-           pinsId: [], 
-           boardsId: [],
-           boardsFollowing: [1]
+           email: "jj@gmail.com"
        }
     },
      pins: {
@@ -30,7 +24,6 @@
            title: "Snowboarding",
            description: "", 
            uploaderId: 1,
-           boardId: [1]
            url: ""
        },
        2: {
@@ -38,7 +31,6 @@
            title: "Wallpaper",
            description: "cool photo", 
            uploaderId: 2,
-           boardId: [2] 
            url: ""
        },
        3: {
@@ -46,7 +38,6 @@
            title: "Great Wall",
            description: "top 10 spots in Beijing", 
            uploaderId: 2,
-           boardId: [3] 
            url: ""
        }
      },
@@ -70,7 +61,6 @@
            description: "Crazy shots",
            public: true, 
            ownerId: 1,
-           pinsId: [1]
         },
         2: {
            id: 2,
@@ -78,7 +68,6 @@
            description: "image collection",
            public: true, 
            ownerId: 2,
-           pinsId: [2]
         },
         3: {
            id: 3,
@@ -86,29 +75,50 @@
            description: "Place I want to visit",
            public: true, 
            ownerId: 2,
-           pinsId: [3]
+        }
+     },
+     pin_boards: {
+        1: {
+           id: 1,
+           pin_id: 1,
+           board_id: 2
+        },
+        2: {
+           id: 2
+           pin_id: 2,
+           board_id: 2
+        },
+        3: {
+           id: 3
+           pin_id: 3,
+           board_id: 1
+        },
+        4: {
+           id: 4
+           pin_id: 3,
+           board_id: 2
         }
      },
      follows: {
         1: {
            id: 1,
            follower_id: 1,
-           followee_id: 2
+           board_id: 2
         },
         2: {
            id: 2
            follower_id: 2,
-           followee_id: 1
+           board_id: 1
         },
         3: {
            id: 3
            follower_id: 3,
-           followee_id: 1
+           board_id: 1
         },
         4: {
            id: 4
            follower_id: 3,
-           followee_id: 2
+           board_id: 2
         }
      },
      likes: {

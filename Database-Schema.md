@@ -13,9 +13,8 @@
 * index on `session_token, unique: true`
 * `has_many pins`
 * `has_many boards`
-* `has_many followers`
 * `has_many following_boards`
-* `has_many following_users`
+
 
 
 ### **`boards`**
@@ -25,7 +24,6 @@
 |`name`         |  string   | not null |
 |`description`  |  body  |   |
 |`owner_id`    |  integer   | not null, indexed, foreign_key|
-|`follower_id`    |  integer   | not null, indexed, foreign_key|
 | `created_at`      |  datetime | not null  |
 |`updated_at`       |  datetime | not null  |
 
@@ -43,13 +41,33 @@
 |`title`         |  string   | not null |
 |`description`  |  body  |   |
 |`uploader_id`    |  integer   | not null, indexed, foreign_key|
-|`board_id`    |  integer   | |
 | `created_at`      |  datetime | not null  |
 |`updated_at`       |  datetime | not null  |
 
 * index on `uploader_id`
 * `belongs_to uploader`
 * `uploader_id` reference `users`
+
+### **`board_pins`**
+| column            | data type |  details  |
+|-------------------|-----------|-----------|
+|`id`               |  integer  | not null, primary key  |
+|`pin_id`         |   integer   | not null, indexed, foreign_key|
+|`board_id`    |  integer   | not null, indexed, foreign_key|
+| `created_at`      |  datetime | not null  |
+|`updated_at`       |  datetime | not null  |
+
+
+### **`follows`**
+| column            | data type |  details  |
+|-------------------|-----------|-----------|
+|`id`               |  integer  | not null, primary key  |
+|`follower_id`   |  integer   | not null , indexed, foreign_key|
+|`board_id`         |  integer   | not null , indexed, foreign_key|
+| `created_at`      |  datetime | not null  |
+|`updated_at`       |  datetime | not null  |
+
+* `follower_id` reference `users`
 * `board_id` reference `boards`
 
 ### **`comments`**
@@ -66,18 +84,6 @@
 * `belongs_to pin`
 * `commenter_id` reference `users`
 * `pin_id` reference `pins`
-
-### **`follows(bonus)`**
-| column            | data type |  details  |
-|-------------------|-----------|-----------|
-|`id`               |  integer  | not null, primary key  |
-|`follower_id`   |  integer   | not null , indexed, foreign_key|
-|`followee_id`         |  integer   | not null , indexed, foreign_key|
-| `created_at`      |  datetime | not null  |
-|`updated_at`       |  datetime | not null  |
-
-* `follower_id` reference `users`
-* `followee_id` reference `users`
 
 ### **`likes(bonus)`**
 | column            | data type |  details  |
